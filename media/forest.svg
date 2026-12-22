@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="800" viewBox="0 0 760 800" role="img" aria-labelledby="title">
+<title id="title">Six artefacts in the forest. Enter at the bottom, exit at the top.</title>
+<rect width="760" height="800" fill="#101819" rx="14"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="36" y="46" font-weight="bold" letter-spacing="3" font-size="16" fill="#dfa678">FEAR OF THE DARK</text>
+<text x="36" y="86" font-size="33" fill="#fff5dc">The forest</text>
+<text x="724" y="84" text-anchor="end" fill="#abc1b4" font-size="17">Pickup locations · facing the exit</text>
+<rect x="36" y="136" width="688" height="568" rx="8" fill="#182826" stroke="#547069"/>
+<path d="M380 136V704 M36 278H724M36 420H724M36 562H724" stroke="#344541" stroke-dasharray="6 6"/>
+<path d="M380 735V686M380 148V104" stroke="#eeb27c" stroke-width="3"/><path d="M372 694L380 683L388 694 M372 111L380 100L388 111" stroke="#eeb27c" stroke-width="3" fill="none"/>
+<g font-size="19" fill="#f3dcc3"><text x="399" y="121">Exit gate and eye</text><text x="399" y="736">From the mansion</text></g>
+<circle cx="574" cy="684" r="16" fill="#e9b282"/><text x="574" y="690" fill="#152021" font-size="17" font-weight="bold" text-anchor="middle">1</text><text x="599" y="690" text-anchor="start" fill="#f8efd9" font-size="18">Skull</text><circle cx="254" cy="659" r="16" fill="#e9b282"/><text x="254" y="665" fill="#152021" font-size="17" font-weight="bold" text-anchor="middle">2</text><text x="229" y="665" text-anchor="end" fill="#f8efd9" font-size="18">Magic ball</text><circle cx="280" cy="442" r="16" fill="#e9b282"/><text x="280" y="448" fill="#152021" font-size="17" font-weight="bold" text-anchor="middle">3</text><text x="255" y="448" text-anchor="end" fill="#f8efd9" font-size="18">Picture</text><circle cx="376" cy="323" r="16" fill="#e9b282"/><text x="376" y="329" fill="#152021" font-size="17" font-weight="bold" text-anchor="middle">4</text><text x="351" y="329" text-anchor="end" fill="#f8efd9" font-size="18">Wooden cross</text><circle cx="558" cy="361" r="16" fill="#e9b282"/><text x="558" y="367" fill="#152021" font-size="17" font-weight="bold" text-anchor="middle">5</text><text x="583" y="367" text-anchor="start" fill="#f8efd9" font-size="18">Books</text><circle cx="542" cy="158" r="16" fill="#e9b282"/><text x="542" y="164" fill="#152021" font-size="17" font-weight="bold" text-anchor="middle">6</text><text x="567" y="164" text-anchor="start" fill="#f8efd9" font-size="18">Jewellery box</text>
+<text x="36" y="775" fill="#abc1b4" font-size="16">Numbers suggest a search order. Trees and barriers are omitted.</text></g></svg>
