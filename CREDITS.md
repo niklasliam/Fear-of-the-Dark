@@ -18,8 +18,8 @@ The main menu uses `TitleTheme.mp3` (1 min 23 s). The file has no identifying au
 
 ## Additional references from my design document
 
-- Art Equilibrium â€” [Horror Mansion](https://assetstore.unity.com/packages/3d/environments/horror-mansion-25414), environment assets.
-- TheMrAngelGames584 â€” [Combined Jumpscare](https://freesound.org/people/TheMrAngelGames584/sounds/671008/), referenced under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) in the design document.
+- Art Equilibrium — [Horror Mansion](https://assetstore.unity.com/packages/3d/environments/horror-mansion-25414), environment assets.
+- TheMrAngelGames584 — [Combined Jumpscare](https://freesound.org/people/TheMrAngelGames584/sounds/671008/), referenced under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) in the design document.
 
 These credits document external sources used during development. They do not grant permission to redistribute the recordings or standalone assets.
 
@@ -27,4 +27,4 @@ These credits document external sources used during development. They do not gra
 
 The terrain uses [Poly Haven](https://polyhaven.com/license) maps. I restored 1K versions of the maps used in the two scenes, keeping the original Unity paths and GUIDs. Some filenames still refer to the 4K source set.
 
-[Burned Ground 01](https://polyhaven.com/a/burned_ground_01) Â· [Aerial Rocks 01](https://polyhaven.com/a/aerial_rocks_01) Â· [Red Dirt Mud 01](https://polyhaven.com/a/red_dirt_mud_01) Â· [Snow 01](https://polyhaven.com/a/snow_01) Â· [Snow 03](https://polyhaven.com/a/snow_03) Â· [Terrain Red 01](https://polyhaven.com/a/terrain_red_01)
+[Burned Ground 01](https://polyhaven.com/a/burned_ground_01) · [Aerial Rocks 01](https://polyhaven.com/a/aerial_rocks_01) · [Red Dirt Mud 01](https://polyhaven.com/a/red_dirt_mud_01) · [Snow 01](https://polyhaven.com/a/snow_01) · [Snow 03](https://polyhaven.com/a/snow_03) · [Terrain Red 01](https://polyhaven.com/a/terrain_red_01)
